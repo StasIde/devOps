@@ -5,7 +5,6 @@ function App() {
     return yourPoints > average;
   }
 
-  console.log(betterThanAverage([100, 40, 34, 57, 29, 72, 57, 88], 75));
 
   return (
     <div>
